@@ -94,18 +94,24 @@ npm test
 smartmart/
 ├── docs/
 │   └── CONTRACT.md          # Frozen integration contract (v1.1)
+├── shared/
+│   └── products.json        # Single catalog source of truth (36 retail products)
 ├── backend/
 │   ├── src/
-│   │   ├── db/              # Repositories, Migrations, Seeders
 │   │   ├── api/             # REST Routes, SSE Endpoints
+│   │   ├── db/              # Repositories, Migrations, Seeders
 │   │   ├── events/          # Kafka Producers, Consumers, Outbox Relay
 │   │   └── search/          # OpenSearch Client & Indexing Logic
-│   └── tests/               # Automated Acceptance Tests
+│   └── tests/               # Automated Acceptance Tests (A through J)
 └── frontend/
     ├── src/
-    │   ├── pages/           # Storefront, POS, Control Tower, Race Arena
-    │   └── components/      # Reusable UI, ProductImage, ErrorBoundary
-    └── public/placeholders/ # Offline-first SVG assets
+    │   ├── api/             # HTTP Client, SSE Subscriber, Mock Handler
+    │   ├── components/      # Reusable UI, ProductImage, MetricCard, Shells
+    │   ├── pages/           # Storefront, POS, Control Tower (X-Ray), Race Arena
+    │   └── state/           # AppContext (role-based state, active customer/store)
+    └── public/
+        ├── placeholders/    # Offline-first SVG category assets
+        └── products/        # High-res local product media (boAt Airdopes, etc.)
 ```
 
 ---
