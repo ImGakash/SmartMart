@@ -8,8 +8,8 @@
 > **A production-grade, event-driven retail platform demonstrating zero-oversell guarantees, self-healing distributed pipelines, and real-time omnichannel inventory synchronization.**
 
 ## 🚀 Live Demo & Video
-*   **Live Frontend:** [Insert Vercel Link Here]
-*   **Live Backend Health:** [Insert Render Link Here]/health
+*   **Live Frontend:** [https://smart-mart-frontend-indol.vercel.app/]
+*   **Live Backend Health:** [https://smartmart-2026.onrender.com/health]
 *   **Demo Walkthrough:** [Insert Loom/YouTube Link Here] *(Recommended: Watch the 2-min race condition proof)*
 
 ---
@@ -146,4 +146,4 @@ smartmart/
 
 ## 👤 Author
 **Akash G**  
-[GitHub](https://github.com/ImGakash) | [LinkedIn](Your_LinkedIn_URL)
+[GitHub](https://github.com/ImGakash) | [LinkedIn](https://www.linkedin.com/in/imgakash/)
