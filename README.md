@@ -10,7 +10,7 @@
 ## 🚀 Live Demo & Video
 *   **Live Frontend:** [https://smart-mart-frontend-indol.vercel.app/]
 *   **Live Backend Health:** [https://smartmart-2026.onrender.com/health]
-*   **Demo Walkthrough:** [Insert Loom/YouTube Link Here] *(Recommended: Watch the 2-min race condition proof)*
+
 
 ---
 
