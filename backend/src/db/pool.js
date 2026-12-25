@@ -66,16 +66,27 @@ pool.on('error', (err) => {
 
 async function withTransaction(fn) {
   const client = await pool.connect();
+  let txErr = null;
+  const onClientError = (err) => {
+    txErr = err;
+  };
+  client.on('error', onClientError);
   try {
     await client.query('BEGIN');
     const result = await fn(client);
     await client.query('COMMIT');
     return result;
   } catch (err) {
-    await client.query('ROLLBACK');
+    txErr = err;
+    try {
+      await client.query('ROLLBACK');
+    } catch (_) {
+      // ignore rollback error on broken connection
+    }
     throw err;
   } finally {
-    client.release();
+    client.removeListener('error', onClientError);
+    client.release(txErr || undefined);
   }
 }
 
